@@ -1,17 +1,20 @@
 {
   "check": "domain",
-  "ran_at": "2026-12-07T17:38:34+07:00",
+  "ran_at": "2026-12-11T00:21:53+07:00",
+  "mode": "full",
   "status": "attention",
   "domain": {
     "domain": "hackathonmerdeka.id",
-    "status": "failed",
     "note": "serves a certificate that does not match its name (known, parked)",
     "https": true,
     "tls_error": "certificate verification failed",
+    "tls_checked_at": "2026-12-11T00:21:53+07:00",
     "domain_expires": "2027-08-13",
-    "domain_days_left": 249,
+    "expiry_checked_at": "2026-12-11T00:21:53+07:00",
+    "domain_days_left": 245,
+    "status": "failed",
     "known": true
   },
-  "expected_interval_hours": 168,
-  "note": "TLS days-left and RDAP expiry, all public data. Registrar auto-renew state is not visible."
+  "expected_interval_hours": 720,
+  "note": "RDAP expiry, all public data. Registrar auto-renew state is not visible; the TLS probe of this parked domain is manual only."
 }
