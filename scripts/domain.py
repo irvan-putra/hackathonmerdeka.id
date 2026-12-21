@@ -1,6 +1,6 @@
 """hackathonmerdeka.id watch: TLS certificate days-left and registration (RDAP) expiry.
 
-Moved out of saksi on 2026-12-01 at Irvan's ask: each domain-owning repo
+Moved into this repo on 2026-12-01 at Irvan's ask: each domain-owning repo
 watches its own domain. Cadence set 2026-12-11 from his review choice
 (5, parked domains): the weekly probe of this known-parked domain is gone, the
 schedule reads only the public expiry once a month, and the full TLS probe

@@ -1,6 +1,6 @@
 name: domain
 # Monthly expiry-only check of this parked domain's registration (RDAP, public
-# data), moved out of saksi on 2026-12-01 at his ask: each domain-owning repo
+# data), moved into this repo on 2026-12-01 at his ask: each domain-owning repo
 # watches its own domain. Cadence set 2026-12-11 from his review choice
 # (parked domains: "use registrar expiry alerts; make these probes manual"):
 # the weekly TLS probe of a domain whose TLS problem is already known is gone,
