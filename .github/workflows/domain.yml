@@ -10,7 +10,10 @@ name: domain
 # lookup stays. A red run means an unexpected read failure.
 on:
   schedule:
-    - cron: '0 2 1 * *'   # 1st of the month, 09:00 WIB; github may delay scheduled runs
+    # Seven minutes past, not on the hour: the hour boundary is when GitHub's
+    # scheduler is busiest, so a job placed there is the one most likely to be
+    # delayed or skipped (hackathonmerdeka.id #2).
+    - cron: '7 2 1 * *'   # 1st of the month, 09:07 WIB
   workflow_dispatch:
 permissions:
   contents: write
