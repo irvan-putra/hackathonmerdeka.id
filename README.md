@@ -4,4 +4,13 @@ Monthly check of this domain's registration expiry (RDAP, public data), run by G
 
 The work on this repository is tracked in its [issues](https://github.com/irvan-putra/hackathonmerdeka.id/issues).
 
+## Roadmap
+
+Open work, grouped by area. Each line is one issue and the issue holds the detail.
+
+**Checks**
+
+- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/hackathonmerdeka.id/issues/1)
+
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
