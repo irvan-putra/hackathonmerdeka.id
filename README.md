@@ -10,7 +10,6 @@ Open work, grouped by area. Each line is one issue and the issue holds the detai
 
 ### Checks
 
-- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/hackathonmerdeka.id/issues/1)
 
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
