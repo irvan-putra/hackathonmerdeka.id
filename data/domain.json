@@ -1,7 +1,7 @@
 {
   "check": "domain",
-  "ran_at": "2026-12-11T00:21:53+07:00",
-  "mode": "full",
+  "ran_at": "2027-01-01T16:38:07+07:00",
+  "mode": "expiry",
   "status": "attention",
   "domain": {
     "domain": "hackathonmerdeka.id",
@@ -10,10 +10,9 @@
     "tls_error": "certificate verification failed",
     "tls_checked_at": "2026-12-11T00:21:53+07:00",
     "domain_expires": "2027-08-13",
-    "expiry_checked_at": "2026-12-11T00:21:53+07:00",
-    "domain_days_left": 245,
-    "status": "failed",
-    "known": true
+    "expiry_checked_at": "2027-01-01T16:38:07+07:00",
+    "domain_days_left": 224,
+    "status": "attention"
   },
   "expected_interval_hours": 720,
   "note": "RDAP expiry, all public data. Registrar auto-renew state is not visible; the TLS probe of this parked domain is manual only."
